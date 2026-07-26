@@ -19,7 +19,7 @@ A simple Python program designed to remind users to take their medicines at spec
 * Conditional statements
 * Time-related functionality
 
-**Project Folder:** `medicine-reminder`
+**Project Folder:** `Medicine reminder`
 
 ---
 
@@ -36,7 +36,7 @@ A command-line quiz game inspired by the popular Indian television quiz show *Ka
 * User input
 * Score calculation
 
-**Project Folder:** `kbc`
+**Project Folder:** `KBC Game`
 
 ---
 
@@ -52,7 +52,7 @@ A simple command-line game where the player competes against the computer using 
 * User input
 * Game logic
 
-**Project Folder:** `snake-water-gun`
+**Project Folder:** `Snake water gun game`
 
 ---
 
@@ -67,7 +67,7 @@ A Python program that gives the user a greeting based on the current time of the
 * Conditional statements
 * Time-based logic
 
-**Project Folder:** `time-based-greeting`
+**Project Folder:** `Time based greeting`
 
 ---
 
@@ -98,4 +98,4 @@ I plan to improve these projects by adding more features, better user interfaces
 **Mitali Das**
 
 
-Computer Science Student | AI/ML Enthusiast | Learning & Building with Python
+Computer Science Student | Learning & Building with Python
